@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in picodex is broken or surprising.
+title: "[bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not include API keys, tokens, or personal data. For security issues,
+        use private vulnerability reporting instead of a public issue.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, and what went wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Click ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: picodex version and channel
+      description: From `pdx update` or the app's update view (stable, beta, or dev).
+      placeholder: "0.1.8 stable"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and version
+      placeholder: "macOS 15.2 / Ubuntu 24.04"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Output of `pdx logs -n 200`, or the relevant tail of `px.log`.
+      render: text
+  - type: textarea
+    id: context
+    attributes:
+      label: Screenshots, session export, or extra context
+      description: Optional. Check screenshots and exports for secrets before attaching.

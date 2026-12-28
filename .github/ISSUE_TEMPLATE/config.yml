@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: picodex downloads
+    url: https://picodex.app/
+    about: Download picodex or check the latest release.
+  - name: Documentation and updates
+    url: https://picodex.app/releases/stable/index.html
+    about: Release notes, installers, and updater feeds.

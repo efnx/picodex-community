@@ -1,0 +1,4 @@
+/target/
+*.db
+*.db-history
+.DS_Store
