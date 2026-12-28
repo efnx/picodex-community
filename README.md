@@ -3,6 +3,8 @@
 Public home for [picodex](https://picodex.app): bug reports, feature requests,
 and the future home of the plugin SDK and example crates.
 
+Compute like it's 1999!
+
 ## Report a bug
 
 Open an issue with the **Bug report** template. Please include:
