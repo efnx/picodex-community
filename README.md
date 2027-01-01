@@ -9,7 +9,7 @@ Compute like it's 1999!
 
 Open an issue with the **Bug report** template. Please include:
 
-- picodex version and channel (`stable`, `beta`, `dev`) from `pdx update`
+- picodex version and channel found in the lower right corner
 - OS and version
 - steps to reproduce and what you expected
 - relevant logs: `pdx logs -n 200`, or attach the relevant tail of
